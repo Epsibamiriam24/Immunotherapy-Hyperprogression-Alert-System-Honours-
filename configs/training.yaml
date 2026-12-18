@@ -1,0 +1,19 @@
+model:
+  in_channels: 9
+  out_channels: 1
+  base_channels: 16
+
+training:
+  epochs: 100
+  batch_size: 8
+  learning_rate: 0.0001
+  monte_carlo_runs: 30
+
+preprocessing:
+  use_2_5d: true
+  selected_slices: 3
+  modalities: ["FLAIR", "T1CE", "T2"]
+
+monitoring:
+  risk_threshold: 0.15
+  alert_label: "Hyperprogression Risk"
